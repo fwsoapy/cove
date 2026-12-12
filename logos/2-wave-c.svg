@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cove logo: Wave C">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<clipPath id="i"><circle cx="256" cy="256" r="86"/></clipPath></defs>
+<rect x="50" y="50" width="412" height="412" rx="94" fill="url(#bg)"/>
+<rect x="52" y="52" width="408" height="408" rx="92" fill="none" stroke="#60A5FA" stroke-opacity=".16" stroke-width="4"/>
+<path d="M349 163A132 132 0 1 0 349 349" fill="none" stroke="url(#w)" stroke-width="46" stroke-linecap="round"/>
+<g clip-path="url(#i)"><path d="M150 268C186 236 220 236 256 264C292 292 326 292 362 260V360H150Z" fill="#E6EDF7"/></g>
+</svg>

@@ -1,0 +1,92 @@
+[
+ {
+  "state": "normal browsing",
+  "windowsBefore": 4,
+  "hiddenMs": 78,
+  "keyDeliveryMs": 55,
+  "cameBack": 0,
+  "unmountedS": 3.37,
+  "log": "launcher hidden 3 ms, all hidden 24 ms (shell answered), engine quit 239 ms, unmounted 757 ms"
+ },
+ {
+  "state": "video playing",
+  "windowsBefore": 3,
+  "hiddenMs": 43,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.08,
+  "log": "launcher hidden 2 ms, all hidden 65 ms (shell silent), engine quit 270 ms, unmounted 780 ms"
+ },
+ {
+  "state": "picture in picture",
+  "windowsBefore": 4,
+  "hiddenMs": 39,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.09,
+  "log": "launcher hidden 5 ms, all hidden 45 ms (shell silent), engine quit 275 ms, unmounted 852 ms"
+ },
+ {
+  "state": "lunch mode",
+  "windowsBefore": 2,
+  "hiddenMs": 102,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.15,
+  "log": "launcher hidden 3 ms, all hidden 30 ms (shell silent), engine quit 243 ms, unmounted 824 ms"
+ },
+ {
+  "state": "command bar open",
+  "windowsBefore": 4,
+  "hiddenMs": 60,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.1,
+  "log": "launcher hidden 3 ms, all hidden 71 ms (shell silent), engine quit 315 ms, unmounted 868 ms"
+ },
+ {
+  "state": "settings open",
+  "windowsBefore": 4,
+  "hiddenMs": 48,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.1,
+  "log": "launcher hidden 4 ms, all hidden 85 ms (shell silent), engine quit 345 ms, unmounted 899 ms"
+ },
+ {
+  "state": "screenshot overlay open",
+  "windowsBefore": 3,
+  "hiddenMs": 215,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.26,
+  "log": "launcher hidden 3 ms, all hidden 90 ms (shell silent), engine quit 343 ms, unmounted 881 ms"
+ },
+ {
+  "state": "download running",
+  "windowsBefore": 3,
+  "hiddenMs": 58,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.1,
+  "log": "launcher hidden 4 ms, all hidden 69 ms (shell silent), engine quit 357 ms, unmounted 926 ms"
+ },
+ {
+  "state": "volume busy",
+  "windowsBefore": 3,
+  "hiddenMs": 104,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.14,
+  "log": "launcher hidden 3 ms, all hidden 79 ms (shell silent), engine quit 291 ms, unmounted 1754 ms"
+ },
+ {
+  "state": "lock screen showing",
+  "windowsBefore": 1,
+  "hiddenMs": 88,
+  "keyDeliveryMs": 0,
+  "cameBack": 0,
+  "unmountedS": 3.12,
+  "log": "launcher hidden 29 ms, all hidden 29 ms (shell silent), engine quit 29 ms, unmounted 98 ms"
+ }
+]

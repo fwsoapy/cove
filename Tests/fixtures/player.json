@@ -1,0 +1,4 @@
+{"videoDetails":{"videoId":"dQw4w9WgXcQ"},"captions":{"playerCaptionsTracklistRenderer":{"captionTracks":[
+{"baseUrl":"https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&lang=en","name":{"simpleText":"English (auto-generated)"},"languageCode":"en","kind":"asr"},
+{"baseUrl":"https://www.youtube.com/api/timedtext?v=dQw4w9WgXcQ&lang=de","name":{"runs":[{"text":"German"}]},"languageCode":"de"},
+{"name":{"simpleText":"Broken"},"languageCode":"xx"}]}}}

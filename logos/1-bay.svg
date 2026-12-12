@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cove logo: Bay">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<clipPath id="t"><rect x="50" y="50" width="412" height="412" rx="94"/></clipPath></defs>
+<rect x="50" y="50" width="412" height="412" rx="94" fill="url(#bg)"/>
+<rect x="52" y="52" width="408" height="408" rx="92" fill="none" stroke="#60A5FA" stroke-opacity=".16" stroke-width="4"/>
+<g clip-path="url(#t)"><path d="M470 120C390 104 318 92 250 112C166 137 118 204 128 284C138 362 206 408 278 396C340 386 380 340 372 290C365 248 326 224 290 236C262 246 250 272 262 294" fill="none" stroke="url(#w)" stroke-width="58" stroke-linecap="round"/>
+</g>
+</svg>

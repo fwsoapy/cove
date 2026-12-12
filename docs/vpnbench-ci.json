@@ -1,0 +1,489 @@
+{
+ "started": "2026-12-11T17:48:29.183Z",
+ "runs": [
+  {
+   "name": "direct",
+   "round": 1,
+   "label": "direct",
+   "reached": true,
+   "ip": "13.105.49.206",
+   "loc": "US",
+   "colo": "SJC",
+   "latencyMs": 45,
+   "mbps": 410.9,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 107,
+     "load": 1450
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 137,
+     "load": 3316
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 12,
+     "ttfb": 103,
+     "load": 422
+    }
+   ],
+   "siteLoadMedianMs": 1450
+  },
+  {
+   "name": "Planet VPN",
+   "id": "hipncndjamdcmphkgngojegjblibadbe",
+   "round": 1,
+   "connected": true,
+   "seconds": 15,
+   "clicks": [
+    "agree and continue",
+    "connect to vpn",
+    "class animation__qr absolute w-full h-full animation__qr--connecting"
+   ],
+   "label": "Planet VPN",
+   "reached": true,
+   "ip": "57.129.2.56",
+   "loc": "DE",
+   "colo": "FRA",
+   "latencyMs": 183,
+   "mbps": 11.5,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 955,
+     "load": 4236
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 1015,
+     "load": 2002
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 874,
+     "load": 2743
+    }
+   ],
+   "siteLoadMedianMs": 2743
+  },
+  {
+   "name": "Browsec",
+   "id": "omghfjlpggmjjaagoclmmobgdodcjboh",
+   "round": 1,
+   "connected": true,
+   "seconds": 12,
+   "clicks": [
+    "start vpn"
+   ],
+   "label": "Browsec",
+   "reached": true,
+   "ip": "51.15.24.45",
+   "loc": "NL",
+   "colo": "AMS",
+   "latencyMs": 181,
+   "mbps": 87.8,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 903,
+     "load": 3155
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 1070,
+     "load": 4304
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 1856,
+     "load": 7100
+    }
+   ],
+   "siteLoadMedianMs": 4304
+  },
+  {
+   "name": "Touch VPN",
+   "id": "bihmplhobchoageeokmgbdihknkjbknd",
+   "round": 1,
+   "connected": true,
+   "seconds": 7,
+   "clicks": [
+    "connect"
+   ],
+   "label": "Touch VPN",
+   "reached": true,
+   "ip": "2a0d:5600:222:4000:ccc1:27f7:a55e:b0e0",
+   "loc": "US",
+   "colo": "LAX",
+   "latencyMs": 55,
+   "mbps": 498.8,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 158,
+     "load": 2813
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 191,
+     "load": 2752
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 345,
+     "load": 9230
+    }
+   ],
+   "siteLoadMedianMs": 2813
+  },
+  {
+   "name": "Hola",
+   "id": "gkojfkhlekighikafcpjkiklfbnlmeio",
+   "round": 1,
+   "connected": false,
+   "seconds": 92,
+   "clicks": [
+    "connect",
+    "got it",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found.",
+    "error Session with given id not found."
+   ]
+  },
+  {
+   "name": "VeePN",
+   "id": "majdfhpaihoncoakbjgbdhglocklcgno",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": [
+    "continue"
+   ]
+  },
+  {
+   "name": "1ClickVPN",
+   "id": "fcfhplploccackoneaefokcmbjfbkenj",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": [
+    "accept"
+   ]
+  },
+  {
+   "name": "Hotspot Shield",
+   "id": "nlbejmccbhkncgokjcmghpfloaajcffj",
+   "round": 1,
+   "connected": false,
+   "seconds": 93,
+   "clicks": []
+  },
+  {
+   "name": "uVPN",
+   "id": "jaoafpkngncfpfggjefnekilbkcpjdgp",
+   "round": 1,
+   "connected": true,
+   "seconds": 16,
+   "clicks": [
+    "class btn not_connected",
+    "class btn connection",
+    "class btn not_connected"
+   ],
+   "label": "uVPN",
+   "reached": true,
+   "ip": "45.152.183.238",
+   "loc": "ES",
+   "colo": "OTP",
+   "latencyMs": 334,
+   "mbps": 49.5,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 448,
+     "load": 3078
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 1614,
+     "load": 2935
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 676,
+     "load": 13823
+    }
+   ],
+   "siteLoadMedianMs": 3078
+  },
+  {
+   "name": "CyberGhost",
+   "id": "ffbkglfijbcbgblgflchnbphjdllaogb",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": [
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12",
+    "class _powerIcon_ktz2m_12"
+   ]
+  },
+  {
+   "name": "Urban VPN",
+   "id": "eppiocemhmnlbhjplcgkofciiegomcon",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": [
+    "accept",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00",
+    "class 00 : 00 : 00"
+   ]
+  },
+  {
+   "name": "VPNLY",
+   "id": "lneaocagcijjdpkcabeanfpdbmapcjjg",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": [
+    "connect",
+    "agree and continue"
+   ]
+  },
+  {
+   "name": "Free VPN (jcbii)",
+   "id": "jcbiifklmgnkppebelchllpdbnibihel",
+   "round": 1,
+   "connected": false,
+   "seconds": 91,
+   "clicks": []
+  },
+  {
+   "name": "direct",
+   "round": 2,
+   "label": "direct",
+   "reached": true,
+   "ip": "13.105.49.206",
+   "loc": "US",
+   "colo": "SJC",
+   "latencyMs": 39,
+   "mbps": 1350.4,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 103,
+     "load": 798
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 19,
+     "ttfb": 45,
+     "load": 418
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 20,
+     "ttfb": 112,
+     "load": 212
+    }
+   ],
+   "siteLoadMedianMs": 418
+  },
+  {
+   "name": "Planet VPN",
+   "id": "hipncndjamdcmphkgngojegjblibadbe",
+   "round": 2,
+   "connected": true,
+   "seconds": 15,
+   "clicks": [
+    "agree and continue",
+    "connect to vpn",
+    "class animation__qr absolute w-full h-full animation__qr--connecting"
+   ],
+   "label": "Planet VPN",
+   "reached": true,
+   "ip": "51.158.206.103",
+   "loc": "NL",
+   "colo": "AMS",
+   "latencyMs": 199,
+   "mbps": 16.6,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 850,
+     "load": 2321
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 890,
+     "load": 1680
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 795,
+     "load": 2794
+    }
+   ],
+   "siteLoadMedianMs": 2321
+  },
+  {
+   "name": "Browsec",
+   "id": "omghfjlpggmjjaagoclmmobgdodcjboh",
+   "round": 2,
+   "connected": true,
+   "seconds": 13,
+   "clicks": [
+    "start vpn"
+   ],
+   "label": "Browsec",
+   "reached": true,
+   "ip": "185.219.159.147",
+   "loc": "LV",
+   "colo": "ARN",
+   "latencyMs": 224,
+   "mbps": 6.5,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "failed": true
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 3676,
+     "load": 7381
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "failed": true
+    }
+   ],
+   "siteLoadMedianMs": 7381
+  },
+  {
+   "name": "Touch VPN",
+   "id": "bihmplhobchoageeokmgbdihknkjbknd",
+   "round": 2,
+   "connected": true,
+   "seconds": 7,
+   "clicks": [
+    "connect"
+   ],
+   "label": "Touch VPN",
+   "reached": true,
+   "ip": "2604:86c0:6011:2000:412d:eece:fb68:549d",
+   "loc": "US",
+   "colo": "LAX",
+   "latencyMs": 100,
+   "mbps": 710.2,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 151,
+     "load": 637
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 167,
+     "load": 676
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 45,
+     "load": 401
+    }
+   ],
+   "siteLoadMedianMs": 637
+  },
+  {
+   "name": "uVPN",
+   "id": "jaoafpkngncfpfggjefnekilbkcpjdgp",
+   "round": 2,
+   "connected": true,
+   "seconds": 21,
+   "clicks": [
+    "class btn not_connected",
+    "class btn connection",
+    "class btn not_connected",
+    "class btn connection",
+    "class btn not_connected"
+   ],
+   "label": "uVPN",
+   "reached": true,
+   "ip": "45.152.183.238",
+   "loc": "ES",
+   "colo": "OTP",
+   "latencyMs": 329,
+   "mbps": 14.4,
+   "sites": [
+    {
+     "url": "https://www.google.com/",
+     "dns": 0,
+     "ttfb": 471,
+     "load": 7349
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Main_Page",
+     "dns": 0,
+     "ttfb": 1427,
+     "load": 2811
+    },
+    {
+     "url": "https://www.amazon.com/",
+     "dns": 0,
+     "ttfb": 1366,
+     "load": 4006
+    }
+   ],
+   "siteLoadMedianMs": 4006
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "before_vpn": {
+  "setting": true,
+  "proxy": true,
+  "extensions": [
+   [
+    "Cove",
+    true
+   ],
+   [
+    "CyberGhost VPN \u2013 Proxy for Chr",
+    true
+   ],
+   [
+    "Pie Adblock - A Powerful Free ",
+    true
+   ],
+   [
+    "Cove theme",
+    true
+   ]
+  ]
+ },
+ "before": [
+  {
+   "ok": true,
+   "wall": 2.42,
+   "log": {
+    "mounted": 1.0,
+    "configured": 1.0,
+    "started": 1.2,
+    "window": 2.0,
+    "ready": 2.4
+   },
+   "phases": []
+  },
+  {
+   "ok": true,
+   "wall": 2.66,
+   "log": {
+    "mounted": 1.1,
+    "configured": 1.1,
+    "started": 1.3,
+    "window": 2.2,
+    "ready": 2.6
+   },
+   "phases": []
+  },
+  {
+   "ok": true,
+   "wall": 2.27,
+   "log": {
+    "mounted": 0.9,
+    "configured": 0.9,
+    "started": 1.0,
+    "window": 1.9,
+    "ready": 2.2
+   },
+   "phases": []
+  }
+ ],
+ "after": [
+  {
+   "ok": true,
+   "wall": 2.45,
+   "log": {
+    "mounted": 0.9,
+    "configured": 0.9,
+    "started": 1.1,
+    "window": 1.9,
+    "ready": 1.9
+   },
+   "phases": [
+    [
+     "Password check and mount",
+     0,
+     0.909282922744751
+    ],
+    [
+     "Engine check",
+     0.909282922744751,
+     0.9114289283752441
+    ],
+    [
+     "Profile settings",
+     0.9114289283752441,
+     0.9198058843612671
+    ],
+    [
+     "Browser launch",
+     0.9198058843612671,
+     1.0663129091262817
+    ],
+    [
+     "Cove toolbar",
+     1.0663129091262817,
+     1.3852559328079224
+    ],
+    [
+     "Session restore and window",
+     1.0663129091262817,
+     1.871209979057312
+    ],
+    [
+     "Show the window",
+     1.871209979057312,
+     1.8856348991394043
+    ],
+    [
+     "Extensions and tabs",
+     1.0663129091262817,
+     2.358277916908264
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "wall": 2.17,
+   "log": {
+    "mounted": 0.7,
+    "configured": 0.7,
+    "started": 0.9,
+    "window": 1.6,
+    "ready": 1.6
+   },
+   "phases": [
+    [
+     "Password check and mount",
+     0,
+     0.7064189910888672
+    ],
+    [
+     "Engine check",
+     0.7064189910888672,
+     0.7084980010986328
+    ],
+    [
+     "Profile settings",
+     0.7084980010986328,
+     0.7156559228897095
+    ],
+    [
+     "Browser launch",
+     0.7156559228897095,
+     0.8668029308319092
+    ],
+    [
+     "Cove toolbar",
+     0.8668029308319092,
+     1.1298649311065674
+    ],
+    [
+     "Session restore and window",
+     0.8668029308319092,
+     1.5954289436340332
+    ],
+    [
+     "Show the window",
+     1.5954289436340332,
+     1.6176139116287231
+    ],
+    [
+     "Extensions and tabs",
+     0.8668029308319092,
+     2.101741909980774
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "wall": 2.2,
+   "log": {
+    "mounted": 0.7,
+    "configured": 0.7,
+    "started": 0.9,
+    "window": 1.6,
+    "ready": 1.6
+   },
+   "phases": [
+    [
+     "Password check and mount",
+     0,
+     0.7020139694213867
+    ],
+    [
+     "Engine check",
+     0.7020139694213867,
+     0.7042969465255737
+    ],
+    [
+     "Profile settings",
+     0.7042969465255737,
+     0.7134979963302612
+    ],
+    [
+     "Browser launch",
+     0.7134979963302612,
+     0.8727729320526123
+    ],
+    [
+     "Cove toolbar",
+     0.8727729320526123,
+     1.1163029670715332
+    ],
+    [
+     "Session restore and window",
+     0.8727729320526123,
+     1.6251189708709717
+    ],
+    [
+     "Show the window",
+     1.6251189708709717,
+     1.643097996711731
+    ],
+    [
+     "Extensions and tabs",
+     0.8727729320526123,
+     2.1056050062179565
+    ]
+   ]
+  }
+ ],
+ "netcheck": {
+  "rows": [
+   {
+    "dns": 66,
+    "failed": 0,
+    "latency": 40,
+    "load": 2021,
+    "mbps": 882,
+    "name": "Direct",
+    "sites": [
+     {
+      "dns": 0,
+      "load": 829,
+      "protocol": "h3",
+      "site": "www.google.com",
+      "ttfb": 93
+     },
+     {
+      "dns": 66,
+      "load": 521,
+      "protocol": "h2",
+      "site": "en.wikipedia.org",
+      "ttfb": 84
+     },
+     {
+      "dns": 95,
+      "load": 540,
+      "protocol": "h2",
+      "site": "www.amazon.com",
+      "ttfb": 281
+     },
+     {
+      "dns": 0,
+      "load": 2026,
+      "protocol": "h2",
+      "site": "www.youtube.com",
+      "ttfb": 160
+     },
+     {
+      "dns": 118,
+      "load": 333,
+      "protocol": "h2",
+      "site": "www.reddit.com",
+      "ttfb": 134
+     },
+     {
+      "dns": 77,
+      "load": 509,
+      "protocol": "h2",
+      "site": "www.bing.com",
+      "ttfb": 182
+     },
+     {
+      "dns": 64,
+      "load": 2524,
+      "protocol": "h2",
+      "site": "www.apple.com",
+      "ttfb": 294
+     },
+     {
+      "dns": 62,
+      "load": 2021,
+      "protocol": "h2",
+      "site": "github.com",
+      "ttfb": 417
+     },
+     {
+      "dns": 82,
+      "load": 5762,
+      "protocol": "h2",
+      "site": "www.nytimes.com",
+      "ttfb": 440
+     },
+     {
+      "dns": 0,
+      "load": 12020,
+      "protocol": "h2",
+      "site": "www.microsoft.com",
+      "ttfb": 1020
+     }
+    ],
+    "ttfb": 281
+   },
+   {
+    "dns": 0,
+    "failed": 0,
+    "latency": 58,
+    "load": 3369,
+    "mbps": 720.7,
+    "name": "Ad blocker",
+    "sites": [
+     {
+      "dns": 0,
+      "load": 1644,
+      "protocol": "h3",
+      "site": "www.google.com",
+      "ttfb": 100
+     },
+     {
+      "dns": 0,
+      "load": 1127,
+      "protocol": "h2",
+      "site": "en.wikipedia.org",
+      "ttfb": 24
+     },
+     {
+      "dns": 0,
+      "load": 1187,
+      "protocol": "h2",
+      "site": "www.amazon.com",
+      "ttfb": 184
+     },
+     {
+      "dns": 0,
+      "load": 6900,
+      "protocol": "h2",
+      "site": "www.youtube.com",
+      "ttfb": 145
+     },
+     {
+      "dns": 0,
+      "load": 710,
+      "protocol": "h2",
+      "site": "www.reddit.com",
+      "ttfb": 12
+     },
+     {
+      "dns": 0,
+      "load": 935,
+      "protocol": "h2",
+      "site": "www.bing.com",
+      "ttfb": 183
+     },
+     {
+      "dns": 0,
+      "load": 3725,
+      "protocol": "h2",
+      "site": "www.apple.com",
+      "ttfb": 4
+     },
+     {
+      "dns": 0,
+      "load": 3369,
+      "protocol": "h2",
+      "site": "github.com",
+      "ttfb": 483
+     },
+     {
+      "dns": 0,
+      "load": 3939,
+      "protocol": "h2",
+      "site": "www.nytimes.com",
+      "ttfb": 394
+     },
+     {
+      "dns": 0,
+      "load": 4242,
+      "protocol": "h2",
+      "site": "www.microsoft.com",
+      "ttfb": 41
+     }
+    ],
+    "ttfb": 145
+   },
+   {
+    "dns": 0,
+    "failed": 0,
+    "latency": 46,
+    "load": 1126,
+    "mbps": 466.5,
+    "name": "Touch VPN",
+    "sites": [
+     {
+      "dns": 0,
+      "load": 705,
+      "protocol": "h2",
+      "site": "www.google.com",
+      "ttfb": 146
+     },
+     {
+      "dns": 0,
+      "load": 367,
+      "protocol": "h2",
+      "site": "en.wikipedia.org",
+      "ttfb": 138
+     },
+     {
+      "dns": 0,
+      "load": 1126,
+      "protocol": "h2",
+      "site": "www.amazon.com",
+      "ttfb": 219
+     },
+     {
+      "dns": 0,
+      "load": 1654,
+      "protocol": "h2",
+      "site": "www.youtube.com",
+      "ttfb": 234
+     },
+     {
+      "dns": 0,
+      "load": 110,
+      "protocol": "h2",
+      "site": "www.reddit.com",
+      "ttfb": 72
+     },
+     {
+      "dns": 0,
+      "load": 244,
+      "protocol": "h2",
+      "site": "www.bing.com",
+      "ttfb": 160
+     },
+     {
+      "dns": 0,
+      "load": 533,
+      "protocol": "h2",
+      "site": "www.apple.com",
+      "ttfb": 3
+     },
+     {
+      "dns": 0,
+      "load": 1160,
+      "protocol": "h2",
+      "site": "github.com",
+      "ttfb": 307
+     },
+     {
+      "dns": 0,
+      "load": 9705,
+      "protocol": "h2",
+      "site": "www.nytimes.com",
+      "ttfb": 401
+     },
+     {
+      "dns": 0,
+      "load": 3265,
+      "protocol": "h2",
+      "site": "www.microsoft.com",
+      "ttfb": 132
+     }
+    ],
+    "ttfb": 160
+   },
+   {
+    "failed": 10,
+    "name": "Planet VPN",
+    "note": "did not connect"
+   },
+   {
+    "dns": 0,
+    "failed": 0,
+    "latency": 50,
+    "load": 1531,
+    "mbps": 491.7,
+    "name": "Both (Touch VPN)",
+    "sites": [
+     {
+      "dns": 0,
+      "load": 1472,
+      "protocol": "h2",
+      "site": "www.google.com",
+      "ttfb": 124
+     },
+     {
+      "dns": 0,
+      "load": 853,
+      "protocol": "h2",
+      "site": "en.wikipedia.org",
+      "ttfb": 27
+     },
+     {
+      "dns": 0,
+      "load": 1531,
+      "protocol": "",
+      "site": "www.amazon.com",
+      "ttfb": 285
+     },
+     {
+      "dns": 0,
+      "load": 2541,
+      "protocol": "h2",
+      "site": "www.youtube.com",
+      "ttfb": 156
+     },
+     {
+      "dns": 0,
+      "load": 744,
+      "protocol": "h2",
+      "site": "www.reddit.com",
+      "ttfb": 75
+     },
+     {
+      "dns": 0,
+      "load": 1049,
+      "protocol": "h2",
+      "site": "www.bing.com",
+      "ttfb": 219
+     },
+     {
+      "dns": 0,
+      "load": 1342,
+      "protocol": "h2",
+      "site": "www.apple.com",
+      "ttfb": 7
+     },
+     {
+      "dns": 0,
+      "load": 2022,
+      "protocol": "h2",
+      "site": "github.com",
+      "ttfb": 388
+     },
+     {
+      "dns": 0,
+      "load": 2451,
+      "protocol": "h2",
+      "site": "www.nytimes.com",
+      "ttfb": 69
+     },
+     {
+      "dns": 0,
+      "load": 3486,
+      "protocol": "h2",
+      "site": "www.microsoft.com",
+      "ttfb": 102
+     }
+    ],
+    "ttfb": 124
+   }
+  ],
+  "running": false,
+  "summary": "Ad blocker is the slowest setting: pages take about 3.4 s, against 2.0 s with everything off. Planet VPN did not work.",
+  "to": "launcher",
+  "type": "netcheckResult"
+ },
+ "curl": [
+  {
+   "site": "https://www.google.com/",
+   "dns": 4,
+   "ttfb": 87,
+   "total": 91
+  },
+  {
+   "site": "https://en.wikipedia.org/wiki/Main_Page",
+   "dns": 5,
+   "ttfb": 33,
+   "total": 42
+  },
+  {
+   "site": "https://www.amazon.com/",
+   "dns": 7,
+   "ttfb": 108,
+   "total": 108
+  },
+  {
+   "site": "https://www.youtube.com/",
+   "dns": 6,
+   "ttfb": 100,
+   "total": 242
+  },
+  {
+   "site": "https://www.reddit.com/",
+   "dns": 5,
+   "ttfb": 27,
+   "total": 30
+  },
+  {
+   "site": "https://www.bing.com/",
+   "dns": 10,
+   "ttfb": 115,
+   "total": 180
+  },
+  {
+   "site": "https://www.apple.com/",
+   "dns": 7,
+   "ttfb": 109,
+   "total": 164
+  },
+  {
+   "site": "https://github.com/",
+   "dns": 5,
+   "ttfb": 79,
+   "total": 186
+  },
+  {
+   "site": "https://www.nytimes.com/",
+   "dns": 7,
+   "ttfb": 90,
+   "total": 90
+  },
+  {
+   "site": "https://www.microsoft.com/",
+   "dns": 5,
+   "ttfb": 196,
+   "total": 251
+  }
+ ],
+ "vpnSwitch": {
+  "touch": {
+   "changed": true,
+   "proxy": true
+  },
+  "planet": {
+   "changed": false,
+   "proxy": false
+  }
+ }
+}

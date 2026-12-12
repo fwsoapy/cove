@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cove logo: Shield C">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+</defs>
+<rect x="50" y="50" width="412" height="412" rx="94" fill="url(#bg)"/>
+<rect x="52" y="52" width="408" height="408" rx="92" fill="none" stroke="#60A5FA" stroke-opacity=".16" stroke-width="4"/>
+<path d="M350 196V164C318 160 284 146 256 122C228 146 194 160 150 164V256C150 322 194 368 256 396C304 374 338 346 350 306" fill="none" stroke="url(#w)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M212 262C230 246 244 246 260 258C276 270 290 270 308 254" fill="none" stroke="#E6EDF7" stroke-width="24" stroke-linecap="round"/>
+</svg>

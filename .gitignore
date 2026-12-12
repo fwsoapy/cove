@@ -1,0 +1,6 @@
+.build/
+dist/
+*.dmg
+extension/core/logo.png
+.DS_Store
+__pycache__/

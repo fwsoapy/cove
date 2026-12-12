@@ -1,0 +1,77 @@
+{
+  "manifest_version": 3,
+  "name": "Cove",
+  "description": "Cove companion: tabs, bookmarks, switches and video tools for the Cove shell",
+  "version": "1.5",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtEGf3NxJDiQrH7M5xfaw+StuiBIFT84X9RllsxXgCaCjyj8Entpm5Dqzh5Otk4JNn85v3r/vTJ6JdAlqF7nXfteno5pYNkN8EySXoisb+zue0OScLDWjkFN+WyJj2355W5TYxbaFgYgDBwkAoT/5Xg9SWZ3UHvfcsN3MOOFfe6SlJw+JtEbLKk/NBoS8Fc4Y4Usc3gUih9hxS61ivVzIW6+TrKX+RUNQ/SCePLoOEqnv6viiSVpKIWZ6ifeXubYGIRW90d04wpoVvT6yHFGahcjHob/DbPi523lSe7GAvS1i2lRQfL4lUhddi8pCutTDbhuV2u+ZqtOkQRTKxWTjCwIDAQAB",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "128": "icon128.png"
+  },
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage",
+    "unlimitedStorage",
+    "topSites",
+    "bookmarks",
+    "favicon",
+    "history",
+    "scripting",
+    "alarms",
+    "management",
+    "nativeMessaging",
+    "settingsPrivate",
+    "system.display",
+    "proxy",
+    "debugger",
+    "contentSettings",
+    "downloads",
+    "downloads.ui",
+    "browsingData"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "transcript-core.js",
+        "yt.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "transcript-core.js",
+        "yt-main.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

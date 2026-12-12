@@ -1,0 +1,96 @@
+{
+  "manifest_version": 3,
+  "name": "Cove theme",
+  "version": "1.0",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA72MOpsbMHH9DICML/nSbd0MwWt3PHXfp2DHLwQOcmByX8uPyKxad59/G0eifILAmq6lyst2KwuwXKU1wsliALLEHbKiBBpiS9ipJzgfGXtfCXmEecC8uNgp/hRKWNCmFG5F1Sf5wuf+gbk5BDOgj1tNWTytQA2/0m1PyWKVayQsD2EPNAVEitGKjSwwd81ngwEkn7k5tHyKdWLSnQCj72Bo4t/s0lkybOrVqDY9mImcGV1loNh71y2VlWVxu16f6WbTSzQRGgRTHmNgKfTwFxEIXzTI5bz5hnQjqolaBlD8pEQ5cG6oEn9DmhcHqFyt5iPBxCn9i2rAQJPWA8EoCcQIDAQAB",
+  "theme": {
+    "colors": {
+      "frame": [
+        11,
+        18,
+        32
+      ],
+      "frame_inactive": [
+        11,
+        18,
+        32
+      ],
+      "frame_incognito": [
+        6,
+        10,
+        19
+      ],
+      "frame_incognito_inactive": [
+        6,
+        10,
+        19
+      ],
+      "toolbar": [
+        18,
+        28,
+        46
+      ],
+      "toolbar_text": [
+        230,
+        237,
+        247
+      ],
+      "toolbar_button_icon": [
+        230,
+        237,
+        247
+      ],
+      "tab_text": [
+        230,
+        237,
+        247
+      ],
+      "tab_background_text": [
+        157,
+        176,
+        204
+      ],
+      "tab_background_text_inactive": [
+        157,
+        176,
+        204
+      ],
+      "bookmark_text": [
+        230,
+        237,
+        247
+      ],
+      "ntp_background": [
+        11,
+        18,
+        32
+      ],
+      "ntp_text": [
+        230,
+        237,
+        247
+      ],
+      "ntp_link": [
+        96,
+        165,
+        250
+      ],
+      "omnibox_background": [
+        11,
+        18,
+        32
+      ],
+      "omnibox_text": [
+        230,
+        237,
+        247
+      ],
+      "button_background": [
+        18,
+        28,
+        46,
+        0
+      ]
+    }
+  }
+}

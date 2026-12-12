@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cove logo: Inlet">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<mask id="m"><rect width="512" height="512" fill="#fff"/><path d="M420 214C364 214 340 196 300 196C262 196 234 222 234 256C234 290 262 316 300 316C340 316 364 298 420 298Z" fill="#000"/></mask></defs>
+<rect x="50" y="50" width="412" height="412" rx="94" fill="url(#bg)"/>
+<rect x="52" y="52" width="408" height="408" rx="92" fill="none" stroke="#60A5FA" stroke-opacity=".16" stroke-width="4"/>
+<circle cx="256" cy="256" r="146" fill="url(#w)" mask="url(#m)"/><circle cx="300" cy="256" r="26" fill="#E6EDF7"/>
+</svg>

@@ -1,0 +1,4 @@
+{"wireMagic":"pb3","events":[{"tStartMs":0,"dDurationMs":1000,"id":1,"wpWinPosId":1},
+{"tStartMs":1200,"dDurationMs":2300,"segs":[{"utf8":"first "},{"utf8":"line","tOffsetMs":400}]},
+{"tStartMs":3500,"aAppend":1,"segs":[{"utf8":"\n"}]},
+{"tStartMs":4000,"dDurationMs":1500,"segs":[{"utf8":"second  line"}]}]}

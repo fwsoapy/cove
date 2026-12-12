@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cove logo: Keyhole bay">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A2A47"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<clipPath id="k"><path d="M256 122a78 78 0 0 1 46 141l26 112a14 14 0 0 1-14 17H198a14 14 0 0 1-14-17l26-112a78 78 0 0 1 46-141z"/></clipPath></defs>
+<rect x="50" y="50" width="412" height="412" rx="94" fill="url(#bg)"/>
+<rect x="52" y="52" width="408" height="408" rx="92" fill="none" stroke="#60A5FA" stroke-opacity=".16" stroke-width="4"/>
+<g clip-path="url(#k)"><rect x="150" y="100" width="212" height="310" fill="#E6EDF7"/><path d="M150 226C186 200 220 200 256 224C292 248 326 248 362 222V420H150Z" fill="url(#w)"/><path d="M150 306C186 282 220 282 256 304C292 326 326 326 362 302V420H150Z" fill="#1D4ED8"/></g>
+</svg>

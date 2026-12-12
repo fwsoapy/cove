@@ -1,0 +1,145 @@
+name: build
+on:
+  push:
+    branches: [main, v1.3, v1.4]
+    paths-ignore: ['**.md', 'logos/preview.html']
+  workflow_dispatch:
+concurrency: { group: 'build-${{ github.ref }}', cancel-in-progress: true }
+permissions: { contents: read }
+jobs:
+  logic:
+    runs-on: ubuntu-latest
+    container: swift:6.0
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift test
+  scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test Tests/transcript.test.js Tests/sleep.test.js
+      - run: for f in extension/core/*.js; do node --check "$f"; done
+      - name: Live transcript (soft fail)
+        run: timeout 60 node Tests/live-transcript.js || true
+  mac:
+    needs: [logic, scripts]
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .build
+          key: swift-${{ runner.os }}-${{ hashFiles('Sources/**', 'Package.swift') }}
+          restore-keys: swift-${{ runner.os }}-
+      - run: bash scripts/build.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: dmg, path: dist/Cove.dmg, retention-days: 7 }
+      - name: End to end test
+        if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[e2e]')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          # The released 1.4.1 build, for the upgrade test.
+          gh release download v1.4.1 -p Cove.dmg -D old || echo "no 1.4.1 release to upgrade from"
+          python3 -u scripts/e2e.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: shots, path: shots, retention-days: 7 }
+  features:
+    needs: [logic, scripts]
+    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[e2e]') || contains(github.event.head_commit.message, '[f14]')
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .build
+          key: swift-${{ runner.os }}-${{ hashFiles('Sources/**', 'Package.swift') }}
+          restore-keys: swift-${{ runner.os }}-
+      - run: bash scripts/build.sh
+      - name: 1.4 features (tab search, sleeping tabs, folder keys, taken shortcuts, Remote Watch Guard)
+        run: python3 -u scripts/e2e14.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: shots14, path: shots, retention-days: 7 }
+  v15:
+    needs: [logic, scripts]
+    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[e2e]') || contains(github.event.head_commit.message, '[f15]')
+    runs-on: macos-15-intel
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .build
+          key: swift-${{ runner.os }}-${{ hashFiles('Sources/**', 'Package.swift') }}
+          restore-keys: swift-${{ runner.os }}-
+      - run: bash scripts/build.sh
+      - name: 1.5 (unlock time, menu bar, layout, full screen, icons, network check)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          gh release download v1.4.1 -p Cove.dmg -D old || echo "no 1.4.1 release to compare with"
+          python3 -u scripts/e2e15.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: shots15, path: shots, retention-days: 7 }
+  vpnbench:
+    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[vpn]')
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Free VPN extensions, measured from a CI Mac
+        run: |
+          v=$(curl -s https://googlechromelabs.github.io/chrome-for-testing/last-known-good-versions.json | python3 -c "import json,sys;print(json.load(sys.stdin)['channels']['Stable']['version'])")
+          curl -sLo cft.zip "https://storage.googleapis.com/chrome-for-testing-public/$v/mac-x64/chrome-mac-x64.zip" && unzip -q cft.zip
+          node scripts/vpnbench.mjs "$PWD/chrome-mac-x64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing" "$PWD/vb" || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: vpnbench, path: vb/vpnbench.json, retention-days: 7 }
+  soak:
+    needs: [logic, scripts]
+    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[soak]')
+    runs-on: macos-15-intel
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .build
+          key: swift-${{ runner.os }}-${{ hashFiles('Sources/**', 'Package.swift') }}
+          restore-keys: swift-${{ runner.os }}-
+      - run: bash scripts/build.sh
+      - name: One hour with Remote Watch Guard on
+        run: python3 -u scripts/soak.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: soak, path: shots, retention-days: 7 }
+  audit:
+    needs: [logic, scripts]
+    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, '[e2e]') || contains(github.event.head_commit.message, '[audit]')
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .build
+          key: swift-${{ runner.os }}-${{ hashFiles('Sources/**', 'Package.swift') }}
+          restore-keys: swift-${{ runner.os }}-
+      - run: bash scripts/build.sh
+      - name: Panic key and visual audit
+        run: python3 -u scripts/audit.py
+      - name: Contact sheets
+        if: always()
+        run: python3 -m venv /tmp/v && /tmp/v/bin/pip install --quiet pillow && /tmp/v/bin/python scripts/contact.py shots/audit || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: audit, path: shots/audit, retention-days: 7 }

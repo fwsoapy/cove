@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>New tab</title>
+<link rel="stylesheet" href="newtab.css">
+<main>
+  <img id="logo" src="logo.png" alt="Cove" width="64" height="64">
+  <form action="https://www.google.com/search" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <input name="q" type="search" aria-label="Search Google or type an address" placeholder="Search or type an address" autocomplete="off" autofocus>
+    <kbd aria-hidden="true">⌘K</kbd>
+  </form>
+  <nav id="sites" aria-label="Top sites"></nav>
+</main>
+<p id="notice" role="status"></p>
+<script src="newtab.js"></script>
+</html>

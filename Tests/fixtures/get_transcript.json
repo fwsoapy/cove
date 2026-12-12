@@ -1,0 +1,13 @@
+{"actions":[{"clickTrackingParams":"x","updateEngagementPanelAction":{"targetId":"engagement-panel-searchable-transcript","content":{"transcriptRenderer":{"content":{"transcriptSearchPanelRenderer":{
+"body":{"transcriptSegmentListRenderer":{"initialSegments":[
+{"transcriptSegmentRenderer":{"startMs":"0","endMs":"2400","snippet":{"runs":[{"text":"[Music]"}]},"startTimeText":{"simpleText":"0:00"}}},
+{"transcriptSectionHeaderRenderer":{"startMs":"2400","endMs":"60000","snippet":{"simpleText":"Intro"}}},
+{"transcriptSegmentRenderer":{"startMs":"2400","endMs":"5100","snippet":{"runs":[{"text":"hello and\nwelcome "},{"text":"to the  show"}]}}},
+{"transcriptSegmentRenderer":{"startMs":"5100","endMs":"9000","snippet":{"runs":[{"text":"today we talk about​ rockets"}]}}},
+{"transcriptSegmentRenderer":{"startMs":"3725000","endMs":"3727000","snippet":{"runs":[{"text":"see you next time"}]}}},
+{"transcriptSegmentRenderer":{"startMs":"9000","endMs":"9500","snippet":{"runs":[{"text":"   "}]}}}
+]}},
+"footer":{"transcriptFooterRenderer":{"languageMenu":{"sortFilterSubMenuRenderer":{"subMenuItems":[
+{"title":"English (auto-generated)","selected":true,"continuation":{"reloadContinuationData":{"continuation":"CgtFTkdMSVNI"}}},
+{"title":"Spanish","selected":false,"continuation":{"reloadContinuationData":{"continuation":"CgtTUEFOSVNI"}}}
+]}}}}}}}}}}]}
